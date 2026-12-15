@@ -17,7 +17,7 @@ The Helm Chart is a simple web application that uses Nginx.
 
 Ensure that the following requirements are met before deploying the example application:
 - Helm v3 version 3.8 or higher. Installation instructions for `helm` are available [here](https://helm.sh/docs/intro/install/).
-- Setup the following [Okteto Variables](https://www.okteto.com/docs/manifest/okteto-variables/#manage-okteto-variables-from-the-okteto-dashboard):
+- Setup the following [Okteto Variables](https://www.okteto.com/docs/application-environments/okteto-variables/#in-the-okteto-ui):
   - `REGISTRY_HOST`: The hostname of the OCI registry.
   - `REGISTRY_REPO`: The repository name in the OCI registry.
 
